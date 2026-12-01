@@ -1,4 +1,4 @@
-# Daily Income Radar - 2026-11-30
+# Daily Income Radar - 2026-12-01
 
 Auto-generated from free public APIs (Hacker News Algolia). Zero cost, no keys.
 
