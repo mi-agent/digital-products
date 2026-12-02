@@ -1,4 +1,4 @@
-# Daily Income Radar - 2026-12-01
+# Daily Income Radar - 2026-12-02
 
 Auto-generated from free public APIs (Hacker News Algolia). Zero cost, no keys.
 
@@ -26,7 +26,6 @@ AI content farms, Etsy bulk AI, KDP AI books, C-end Skill retail, large enterpri
 - [Ask HN: Show your micro-SaaS (November 2026)](https://news.ycombinator.com/item?id=50329077) - 3 pts - 2026-11-01 - query: micro saas
 - [Ask HN: Who Has Automated Their Side Hustle? How Did You Do It?](https://news.ycombinator.com/item?id=42086415) - 3 pts - 2024-11-08 - query: passive income automation
 - [Get passive income building actors: Pays more than open source, easier than SaaS](https://blog.apify.com/make-regular-passive-income-developing-web-automation-actors-b0392278d085) - 3 pts - 2021-05-03 - query: passive income automation
-- [Open-Source FPGA The "startup idea" to "go big fast"](https://news.ycombinator.com/item?id=50595097) - 2 pts - 2026-11-22 - query: side project revenue
 - [Show HN: OctoLoops – automated marketing for indie devs](https://octoloops.com) - 2 pts - 2026-09-02 - query: side project revenue
 - [Show HN: Aurabid, pay more to get ranked #1 and beat others](https://aurabid.now/) - 2 pts - 2026-08-22 - query: indie hacker MRR
 - [Show HN: Find what users want by analyzing app reviews](https://seam.obverselabs.com/) - 2 pts - 2026-08-04 - query: indie hacker MRR
@@ -34,6 +33,7 @@ AI content farms, Etsy bulk AI, KDP AI books, C-end Skill retail, large enterpri
 - [Show HN: I built a $9 Ahrefs alternative because raw SEO data is cheap](https://idiotproofseo.com/) - 2 pts - 2026-04-05 - query: indie hacker MRR
 - [Show HN: PremiumFlow – Track true cost basis for the "Wheel" strategy and LEAPS](https://premiumflow.base44.app/) - 2 pts - 2025-12-23 - query: passive income automation
 - [Have you had a chance to make passive streams of income while you sleep?](https://news.ycombinator.com/item?id=23015693) - 2 pts - 2020-04-29 - query: passive income automation
+- [Show HN: streamable – if Python's stdlib got sync/async concurrent streams](https://github.com/ebonnal/streamable) - 1 pts - 2026-12-02 - query: side project revenue
 - [Show HN: Web Analytics Focused on Revenue](https://revscope.co/demo/) - 1 pts - 2026-10-04 - query: side project revenue
 - [Show HN: IP to Company API – turn any IP into business data](https://elioplus.com/ip-to-company-api) - 1 pts - 2026-09-11 - query: side project revenue
 - [Show HN: Rewire Text – system-wide text transforms with BYOK and local-models](https://sunsetmesasoftware.com/rewire-text/) - 1 pts - 2026-07-07 - query: side project revenue
