@@ -1,4 +1,4 @@
-# Daily Income Radar - 2026-12-06
+# Daily Income Radar - 2026-12-07
 
 Auto-generated from free public APIs (Hacker News Algolia). Zero cost, no keys.
 
@@ -27,6 +27,7 @@ AI content farms, Etsy bulk AI, KDP AI books, C-end Skill retail, large enterpri
 - [Ask HN: Show your micro-SaaS (November 2026)](https://news.ycombinator.com/item?id=50329077) - 3 pts - 2026-11-01 - query: micro saas
 - [Ask HN: Who Has Automated Their Side Hustle? How Did You Do It?](https://news.ycombinator.com/item?id=42086415) - 3 pts - 2024-11-08 - query: passive income automation
 - [Get passive income building actors: Pays more than open source, easier than SaaS](https://blog.apify.com/make-regular-passive-income-developing-web-automation-actors-b0392278d085) - 3 pts - 2021-05-03 - query: passive income automation
+- [Show HN: RouteTwelve – Share directions the way you would in person](https://route12.app/) - 2 pts - 2026-12-07 - query: side project revenue
 - [Open-Source FPGA The "startup idea" to "go big fast"](https://news.ycombinator.com/item?id=50595097) - 2 pts - 2026-11-22 - query: side project revenue
 - [Show HN: OctoLoops – automated marketing for indie devs](https://octoloops.com) - 2 pts - 2026-09-02 - query: side project revenue
 - [Show HN: Aurabid, pay more to get ranked #1 and beat others](https://aurabid.now/) - 2 pts - 2026-08-22 - query: indie hacker MRR
@@ -37,7 +38,6 @@ AI content farms, Etsy bulk AI, KDP AI books, C-end Skill retail, large enterpri
 - [Using Automation to Generate $300/mo in Passive Income](https://www.indiehackers.com/interview/hacker-news-books-f722392b01) - 2 pts - 2018-02-26 - query: passive income automation
 - [Show HN: Web Analytics Focused on Revenue](https://revscope.co/demo/) - 1 pts - 2026-10-04 - query: side project revenue
 - [Show HN: IP to Company API – turn any IP into business data](https://elioplus.com/ip-to-company-api) - 1 pts - 2026-09-11 - query: side project revenue
-- [Show HN: Rewire Text – system-wide text transforms with BYOK and local-models](https://sunsetmesasoftware.com/rewire-text/) - 1 pts - 2026-07-07 - query: side project revenue
 - [Show HN: Deploylist – StumbleUpon feed for upvoted web projects on HN and Reddit](https://deploylist.com/) - 1 pts - 2026-10-06 - query: indie hacker MRR
 - [My micro SaaS of $600k ARR is looking for a Founding Engineer for a pivot](https://bluemate.nl) - 1 pts - 2026-10-29 - query: micro saas
 - [PyForge – Lightweight, zero-dependency Python and Go utilities for micro-SaaS](https://py-forge.com/) - 1 pts - 2026-10-15 - query: micro saas
