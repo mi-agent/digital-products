@@ -1,4 +1,4 @@
-# Daily Income Radar - 2026-12-27
+# Daily Income Radar - 2026-12-28
 
 Auto-generated from free public APIs (Hacker News Algolia). Zero cost, no keys.
 
@@ -12,7 +12,7 @@ Auto-generated from free public APIs (Hacker News Algolia). Zero cost, no keys.
 ## Rejected by default
 AI content farms, Etsy bulk AI, KDP AI books, C-end Skill retail, large enterprise custom builds, AI bug bounty, pure affiliate.
 
-## Latest signals (30)
+## Latest signals (31)
 
 - [Court denies motion to dismiss DRAM price fixing case](https://litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal) - 538 pts - 2026-11-15 - query: micro saas
 - [Launch HN: Rise Reforming (YC S26) – Turning Waste Gases into Valuable Chemicals](https://www.rise-reforming.com) - 85 pts - 2026-07-27 - query: side project revenue
