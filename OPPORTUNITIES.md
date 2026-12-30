@@ -1,4 +1,4 @@
-# Daily Income Radar - 2026-12-29
+# Daily Income Radar - 2026-12-30
 
 Auto-generated from free public APIs (Hacker News Algolia). Zero cost, no keys.
 
@@ -17,7 +17,6 @@ AI content farms, Etsy bulk AI, KDP AI books, C-end Skill retail, large enterpri
 - [Launch HN: Rise Reforming (YC S26) – Turning Waste Gases into Valuable Chemicals](https://www.rise-reforming.com) - 85 pts - 2026-07-27 - query: side project revenue
 - [Ask HN: Do you have side-projects that generate >$500 revenue/month?](https://news.ycombinator.com/item?id=50293459) - 41 pts - 2026-10-29 - query: side project revenue
 - [Ask HN: Show your micro-SaaS](https://news.ycombinator.com/item?id=49590656) - 30 pts - 2026-09-06 - query: micro saas
-- [Ask HN: I'm struggling and need some advice](https://news.ycombinator.com/item?id=1892205) - 17 pts - 2010-11-10 - query: passive income automation
 - [Ask HN: Show your micro-SaaS / MRR updates (August 2026)](https://news.ycombinator.com/item?id=49181766) - 13 pts - 2026-08-05 - query: indie hacker MRR
 - [Promises of 'passive income' on Amazon led to death threats for online review](https://www.cnbc.com/2024/09/25/amazon-automation-scammers-sued-by-ftc-for-false-claims-death-threats.html) - 6 pts - 2024-09-26 - query: passive income automation
 - [Show HN: Mochi Analytics](https://www.mochianalytics.com) - 4 pts - 2026-07-06 - query: indie hacker MRR
@@ -33,6 +32,7 @@ AI content farms, Etsy bulk AI, KDP AI books, C-end Skill retail, large enterpri
 - [What I had to unlearn as a perfectionist before I could ship](https://news.ycombinator.com/item?id=48774284) - 2 pts - 2026-07-03 - query: indie hacker MRR
 - [Have you had a chance to make passive streams of income while you sleep?](https://news.ycombinator.com/item?id=23015693) - 2 pts - 2020-04-29 - query: passive income automation
 - [Using Automation to Generate $300/mo in Passive Income](https://www.indiehackers.com/interview/hacker-news-books-f722392b01) - 2 pts - 2018-02-26 - query: passive income automation
+- [Brainstorm HN:  Unions are dying - can technology help?](https://news.ycombinator.com/item?id=5641108) - 2 pts - 2013-05-01 - query: passive income automation
 - [As a swe what do you do in a year?](https://news.ycombinator.com/item?id=50957580) - 1 pts - 2026-12-18 - query: side project revenue
 - [Show HN: Web Analytics Focused on Revenue](https://revscope.co/demo/) - 1 pts - 2026-10-04 - query: side project revenue
 - [Show HN: IP to Company API – turn any IP into business data](https://elioplus.com/ip-to-company-api) - 1 pts - 2026-09-11 - query: side project revenue
