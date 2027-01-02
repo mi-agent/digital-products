@@ -1,4 +1,4 @@
-# Daily Income Radar - 2027-01-01
+# Daily Income Radar - 2027-01-02
 
 Auto-generated from free public APIs (Hacker News Algolia). Zero cost, no keys.
 
@@ -26,16 +26,16 @@ AI content farms, Etsy bulk AI, KDP AI books, C-end Skill retail, large enterpri
 - [Ask HN: Show your micro-SaaS (November 2026)](https://news.ycombinator.com/item?id=50329077) - 3 pts - 2026-11-01 - query: micro saas
 - [Ask HN: Who Has Automated Their Side Hustle? How Did You Do It?](https://news.ycombinator.com/item?id=42086415) - 3 pts - 2024-11-08 - query: passive income automation
 - [Get passive income building actors: Pays more than open source, easier than SaaS](https://blog.apify.com/make-regular-passive-income-developing-web-automation-actors-b0392278d085) - 3 pts - 2021-05-03 - query: passive income automation
+- [Show HN: Reverse engineering bet365's bytecode VM and integrity header in Rust](https://github.com/0xARYA/bet365-solver) - 2 pts - 2027-01-01 - query: side project revenue
 - [Show HN: OctoLoops – automated marketing for indie devs](https://octoloops.com) - 2 pts - 2026-09-02 - query: side project revenue
 - [Show HN: Aurabid, pay more to get ranked #1 and beat others](https://aurabid.now/) - 2 pts - 2026-08-22 - query: indie hacker MRR
 - [Show HN: Find what users want by analyzing app reviews](https://seam.obverselabs.com/) - 2 pts - 2026-08-04 - query: indie hacker MRR
 - [What I had to unlearn as a perfectionist before I could ship](https://news.ycombinator.com/item?id=48774284) - 2 pts - 2026-07-03 - query: indie hacker MRR
-- [Show HN: PremiumFlow – Track true cost basis for the "Wheel" strategy and LEAPS](https://premiumflow.base44.app/) - 2 pts - 2025-12-23 - query: passive income automation
 - [Have you had a chance to make passive streams of income while you sleep?](https://news.ycombinator.com/item?id=23015693) - 2 pts - 2020-04-29 - query: passive income automation
+- [Using Automation to Generate $300/mo in Passive Income](https://www.indiehackers.com/interview/hacker-news-books-f722392b01) - 2 pts - 2018-02-26 - query: passive income automation
 - [As a swe what do you do in a year?](https://news.ycombinator.com/item?id=50957580) - 1 pts - 2026-12-18 - query: side project revenue
 - [Show HN: Web Analytics Focused on Revenue](https://revscope.co/demo/) - 1 pts - 2026-10-04 - query: side project revenue
 - [Show HN: IP to Company API – turn any IP into business data](https://elioplus.com/ip-to-company-api) - 1 pts - 2026-09-11 - query: side project revenue
-- [Show HN: Rewire Text – system-wide text transforms with BYOK and local-models](https://sunsetmesasoftware.com/rewire-text/) - 1 pts - 2026-07-07 - query: side project revenue
 - [New Year Deals 2027 – A curated collection of software, AI and hosting deals](https://news.ycombinator.com/item?id=51021640) - 1 pts - 2026-12-23 - query: indie hacker MRR
 - [Show HN: Deploylist – StumbleUpon feed for upvoted web projects on HN and Reddit](https://deploylist.com/) - 1 pts - 2026-10-06 - query: indie hacker MRR
 - [My micro SaaS of $600k ARR is looking for a Founding Engineer for a pivot](https://bluemate.nl) - 1 pts - 2026-10-29 - query: micro saas
